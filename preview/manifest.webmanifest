@@ -1,0 +1,17 @@
+{
+  "name": "數學極限之塔 Math Tower",
+  "short_name": "數學之塔",
+  "description": "給國一到國三學生的數學 RPG。每一次答錯，都是下一次變強的機會。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0e24",
+  "theme_color": "#0b1026",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
